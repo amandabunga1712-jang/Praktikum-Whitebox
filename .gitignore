@@ -1,0 +1,54 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+build/
+target/
+classes/
+logs/
+bin/
+
+# JaCoCo reports
+*.exec
+jacoco-report/
+jacoco/
+*.html
+*.xml
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary / backup files
+*.log
+*.tmp
+*.bak
+
+# Test results
+test-output/
+*.coverage
+*.coverage.xml
+
+# Gradle build system
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Maven build system
+dependency-reduced-pom.xml
+
+# Java compiled class files
+*.class
+
+# Local environment and credentials
+.env
+
+# Coverage / test results (IDE generated)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/inspectionProfiles/
+.idea/modules.xml
+.idea/compiler.xml
+
+# IDE specific cache
+*.swp
+*.swo
